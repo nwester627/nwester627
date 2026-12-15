@@ -197,20 +197,21 @@ const SPRITE = [
   '...kbsKKKKsbk...',
   '....kbbbbbbk....',
   '.....kbbbbk.....',
-  '..kkjjjwwjjjkk..',
-  '.kjjjjwkkwjjjjk.',
-  'kjkjjjwkkwjjjkjk',
-  'kjkjjjjkkjjjjkjk',
-  'kjkjjjjkkjjjjkjk',
-  'kskjjjjjjjjjjksk',
-  '...kjjjjjjjjk...',
-  '...kjjjkkjjjk...',
-  '...kjjjkkjjjk...',
-  '...kjjjkkjjjk...',
-  '..kooookkooook..',
+  '..kkttttttttkk..',
+  '.kttttttttttttk.',
+  'kskttttttttttksk',
+  'kskttttttttttksk',
+  'kskttttttttttksk',
+  'kskggggwwggggksk',
+  'ksskppppppppkssk',
+  '...kppppppppk...',
+  '...kpppkkpppk...',
+  '...kpppkkpppk...',
+  '...kpppkkpppk...',
+  '..kwwwwkkwwwwk..',
   '..kkkkkkkkkkkk..',
 ];
-const SPRITE_COLORS = { k: '#0a0814', K: '#7a2a3a', h: '#3b2614', b: '#4a3020', s: '#f1c39a', j: '#2e2b4a', w: C.white, o: '#55506e' };
+const SPRITE_COLORS = { k: '#0a0814', K: '#7a2a3a', h: '#3b2614', b: '#4a3020', s: '#f1c39a', t: C.magenta, g: C.gold, w: C.white, p: '#2b2f7a' };
 
 function sprite(x, y, k) {
   const paths = {};
